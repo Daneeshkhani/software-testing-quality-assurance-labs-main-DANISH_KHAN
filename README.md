@@ -2,9 +2,9 @@
 
 ## Student & Course Information
 * **Course Name:** Software Quality Engineering
-* **Student Name:** Danish Bangash
-* **Registration Number:** [Apna Registration Number Likhein]
-* **Semester & Section:** [Apna Semester aur Section Likhein, e.g., 7th Semester - Section C]
+* **Student Name:** Danish khan
+* **Registration Number:** CSC-23F-155
+* **Semester & Section:** 7th Semester - Section C
 * **Lab Instructor:** Hassan Raza
 
 ---
